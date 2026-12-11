@@ -33,7 +33,7 @@ and (min-width: 600px) {
 		border-radius: 50px;
 		width: -moz-fit-content;
 		width: -webkit-fit-content;
-		/*width: fit-content;*/
+		width: 100%;
 		padding: 1.5% 0% 1.25% 0%;
 		margin: 1.5% auto;
 		float: center;
@@ -123,8 +123,13 @@ and (min-width: 600px) {
 	/*Index/About Page*/
 	.introduction {
 		width: 85%;
-		margin: 0% 7.5%;
+		margin: 0% 7.5% 7.5%;
 		float: left;
+	}
+	
+	.introText {
+		float: left;
+		clear: left;
 	}
 	
 	/*Sets Width, Margin-right, and floats left for blocks of text on about and work page*/
@@ -206,7 +211,8 @@ and (min-width: 600px) {
 	
 	.gallerySlideshow img {
 		width: 28%;
-		margin: 2.5%;
+		border: 5px solid #0047A9;
+		margin: 2%;
 		float: left;
 	}
 	
@@ -257,7 +263,7 @@ and (min-width: 600px) {
 	
 	.toolsUsed {
 		list-style-type: circle;
-		width: 46%;
+		width: 40%;
 		margin: 1% 2%;
 		float: left;
 		clear: left;
@@ -376,6 +382,13 @@ and (min-width: 600px) {
 		width: 98%;
 		padding: 1%;
 		background-color: #F9F9F9;
+	}
+	
+	.starImage {
+		width: 50%;
+		margin: auto;
+		float: left;
+		clear: left;
 	}
 	
 	footer {
@@ -521,9 +534,8 @@ and (max-width: 600px) {
 		font-size: 150%;
 		font-weight: 600;
 		font-style: italic;
-		width: 48%;
+		width: 40%;
 		float: left;
-		clear: left;
 		margin: .5% 0% 0% 2%;
 	}
 	
@@ -663,10 +675,9 @@ and (max-width: 600px) {
 	
 	.toolsUsed {
 		list-style-type: circle;
-		width: 46%;
+		width: 100%;
 		margin: 1% 2%;
 		float: left;
-		clear: left;
 	}
 	
 	.projectsSchool {
