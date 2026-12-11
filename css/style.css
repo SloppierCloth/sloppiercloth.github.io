@@ -1,0 +1,815 @@
+/* max-width and min-width is the size of the screen not the device----------- */
+/* max-device-width and min-device-width is the size of the device not the screen----------- */
+
+/* Desktop and Laptop, min-width equals the container size----------- */
+/* min-width, the minimum and up----------- */
+@media all 
+and (min-width: 600px) {
+	
+	head {
+		/*Font Imports*/
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	}
+	
+	body {
+		font-family: Poppins, Helvetica, sans-serif; /*sets a font face to the whole site*/
+		font-size: 1em; /*sets a font size to the whole site*/
+		line-height: 1.5em; /*sets a font height or leading to the whole site*/
+		/*letter-spacing: ?;*/
+		color: #f9fafa; /*sets a font color to the whole site*/
+		background-color: #190662; /*sets background color to whole site*/
+	}
+	
+	header, section, footer, aside, nav, article, figure, figcaption {
+		display: block;
+	}
+	
+	/*margin/padding guide: top right bottom left
+							top/bottom right/left*/
+	header {
+		background-color: #0047A9;
+		border-radius: 50px;
+		width: -moz-fit-content;
+		width: -webkit-fit-content;
+		/*width: fit-content;*/
+		padding: 1.5% 0% 1.25% 0%;
+		margin: 1.5% auto;
+		float: center;
+		clear: center;
+	}
+	
+	nav a {
+		text-decoration: none;
+	}
+	
+	a:hover {
+		color: #BFCC0C;
+		text-decoration: underline;
+	}
+	
+	header nav a {
+		font-size: 2em;
+		font-weight: normal;
+		/*only need line-height for if design breaks
+		line-height: 1.5em;*/
+		color: #F9FAFA;
+	}
+	
+	header nav ul li {
+		display: inline;
+		list-style-type: none;
+		padding: 0% 5%;
+		margin: 0% auto;
+	}
+	
+	.stay {
+		color: #BFCC0C;
+	}
+	
+	/*Heading Guide
+	h1: Main (Circle) Titles
+	h2: Article Titles
+	h3: Section Titles
+	h4: Tools Used Subheading
+	*/
+	
+	h1 {
+		font-size: 500%;
+		font-weight: 700; 
+		text-align: center;
+		width: 20%;
+		padding: 10% 0%;
+		margin: 2.5% 40%;
+		border-radius: 50%;
+		background-color: #BFCC0C;
+		float: left;
+		clear: left;
+	}
+	
+	h2 {
+		font-size: 300%;
+		font-weight: bold;
+		text-align: center;
+		line-height: 1.5em;
+		width: 100%;
+		border-top: 5px solid #0047A9;
+		border-bottom: 5px solid #0047A9;
+		padding: 2% 0%;
+		margin: 1% auto;
+		float: left;
+		clear: left;
+	}
+	
+	h3 {
+		font-size: 200%;
+		font-weight: 600;
+		line-height: 1.5em;
+		float: left;
+		clear: left;
+	}
+	
+	h4 {
+		font-size: 150%;
+		font-weight: 600;
+		font-style: italic;
+		width: 48%;
+		float: left;
+		clear: left;
+		margin: .5% 0% 0% 2%;
+	}
+	
+	/*Index/About Page*/
+	.introduction {
+		width: 85%;
+		margin: 0% 7.5%;
+		float: left;
+	}
+	
+	/*Sets Width, Margin-right, and floats left for blocks of text on about and work page*/
+	.textSpacing {
+		clear: left;
+		width: 42.5%;
+		margin-right: 7.5%;
+		float: left;
+	}
+	
+	.introduction img {
+		width: 42.5%;
+		border-radius: 50%;
+		margin-left: 7.5%;
+		float: left;
+	}
+	
+	.creativeBackground {
+		width: 85%;
+		margin: 0% 7.5%;
+	}
+	
+	.creativeBackground img {
+		width: 42.5%;
+		border-radius: 50px;
+		margin-left: 7.5%;
+		float: left;
+	}
+	
+	.skills {
+		width: 100%;
+	}
+	
+	.skillsBubble {
+		width: 15%;
+		padding: 7.5% 0%;
+		border-radius: 50%;
+		background-image: radial-gradient(circle farthest-corner at 25% 20%, #27AAE1, #0047A9 50%);
+		font-size: 150%;
+		font-style: italic;
+		font-weight: 1, 500;
+		text-align: center;
+		margin: 2.5% 2.5%;
+		float: left;
+	}
+	
+	#skillsBubbleRow2 {
+		clear: left;
+		width: 15%;
+		padding: 7.5% 0%;
+		border-radius: 50%;
+		background-image: radial-gradient(circle farthest-corner at 25% 20%, #27AAE1, #0047A9 50%);
+		font-size: 150%;
+		font-style: italic;
+		font-weight: 1, 500;
+		text-align: center;
+		margin: 2.5% 2.5%;
+		float: left;
+	}
+	
+	.skillsBubble2 {
+		width: 15%;
+		padding: 7.5% 0%;
+		border-radius: 50%;
+		background-image: radial-gradient(circle farthest-corner at 25% 20%, #27AAE1, #0047A9 50%);
+		font-size: 150%;
+		font-style: italic;
+		font-weight: 1, 500;
+		text-align: center;
+		margin: 2.5% 2.5%;
+		float: left;
+	}
+	
+	.favoritePastProjects {
+		width: 100%;
+		float: left;
+		clear: left;
+	}
+	
+	.gallerySlideshow img {
+		width: 28%;
+		margin: 2.5%;
+		float: left;
+	}
+	
+	.gallerySlideshow li {
+		list-style-type: none;
+	}
+	
+	
+	/*Work Page*/
+	.projects {
+		width: 100%;
+		float: left;
+		clear: left;
+	}
+	
+	/*Smooth Scroll Links*/
+	.projectsList {
+		text-align: center;
+		width: 100%;
+		padding: 5% 0%;
+		border-bottom: solid 5px #0047A9;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsList li {
+		display: inline;
+		list-style-type: none;
+		width: 10%;
+		border-radius: 50%;
+		padding: 2.5%;
+		margin: 2.5% 5%;
+		font-size: 2em;
+		font-weight: 700; 
+		text-align: center;
+		background-color: #BFCC0C;
+		float: center;
+	}
+	
+	.projectsList li a:hover {
+		color: purple;
+	}
+	
+	.projectsList li a {
+		color: #F9F9F9;
+		text-decoration: none;
+	}
+	
+	.toolsUsed {
+		list-style-type: circle;
+		width: 46%;
+		margin: 1% 2%;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsSchool {
+		width: 85%;
+		margin: 0% 7.5%;
+	}
+	
+	.projectsSchool img {
+		width: 50%;
+		border-radius: 50px;
+		float: right;
+		
+	}
+	
+	.projectsPersonal {
+		width: 85%;
+		margin: 0% 7.5%;
+	}
+	
+	.projectsPersonal img {
+		width: 50%;
+		border-radius: 50px;
+		float: left;
+	}
+	
+	.projectsLayout {
+		width: 100%;
+		background-color: #0047A9;
+		border-radius: 50px;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsLayout h3 {
+		width: 48%;
+		padding: 2% 0% 0% 2%;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsTextLayout {
+		clear: left;
+		width: 42.5%;
+		margin-right: 5.5%;
+		padding-left: 2%;
+		float: left;
+	}
+	
+	.projectsLayout2 {
+		width: 100%;
+		float: left;
+		clear: left;
+	}
+	
+	.resume {
+		width: 60%;
+		margin: 2.5% 20%;
+		float: left;
+		clear: left;
+	}
+	
+	.resume img {
+		width: 100%;
+		border-radius: 50px;
+	}
+	
+	/*Style for both Send & Download Buttons*/
+	.sendAndDownloadButton {
+		font-size: 200%;
+		font-weight: 600;
+		width: 40%;
+		padding: 2.5%;
+		margin: 2.5% auto;
+		border-radius: 50px;
+		text-align: center;
+		color: #F9F9F9;
+		background-color: #99A30A;
+	}
+	
+	.sendAndDownloadButton:hover {
+		background-color: #BFCC0C;
+	}
+	
+	
+	/*Contact Page*/
+	.emailForm {
+		width: 60%;
+		margin: 2.5% 20%;
+		float: left;
+		clear: left;
+	}
+	
+	label {
+		display: block;
+		font-size: 150%;
+		font-weight: 400;
+		line-height: 1.5em;
+		text-align: center;
+		margin: 1% 0%;
+		width: 100%;
+		float: left;
+	}
+	
+	input {
+		display: block;
+		width: 98%;
+		padding: 1%;
+		background-color: #F9F9F9;
+	}
+	
+	textArea {
+		display: block;
+		width: 98%;
+		padding: 1%;
+		background-color: #F9F9F9;
+	}
+	
+	footer {
+		clear: left;
+		float: left;
+		width: 100%;
+		background-color: #0047A9;
+		text-align: center;
+		font-weight: 300;
+		padding: 1% 0%;
+	}
+}
+
+
+
+/* Smartphones (portrait and landscape), max-width equals the min-width of the ipad version, 1 column----------- */
+/* max-width, the maximum and less----------- */
+@media all 
+and (max-width: 600px) {
+
+	body {
+		font-family: Helvetica, sans-serif; /*sets a font face to the whole site*/
+		font-size: 1em; /*sets a font size to the whole site*/
+		line-height: 1em; /*sets a font height or leading to the whole site*/
+		color: black; /*sets a font color to the whole site*/
+	}
+	
+	img {
+		max-width: 100%;
+	}
+@media all 
+and (max-width: 600px) {
+	
+	head {
+		/*Font Imports*/
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	}
+	
+	body {
+		font-family: Poppins, Helvetica, sans-serif; /*sets a font face to the whole site*/
+		font-size: 1em; /*sets a font size to the whole site*/
+		line-height: 1.5em; /*sets a font height or leading to the whole site*/
+		/*letter-spacing: ?;*/
+		color: #f9fafa; /*sets a font color to the whole site*/
+		background-color: #190662; /*sets background color to whole site*/
+	}
+	
+	header, section, footer, aside, nav, article, figure, figcaption {
+		display: block;
+	}
+	
+	img {
+		max-width: 100%;
+	}
+	
+	/*margin/padding guide: top right bottom left
+							top/bottom right/left*/
+	header {
+		background-color: #0047A9;
+		border-radius: 50px;
+		width: -moz-fit-content;
+		width: -webkit-fit-content;
+		width: fit-content;
+		padding: 1.5% 0% 1.25% 0%;
+		margin: 1.5% auto;
+		float: center;
+		clear: center;
+	}
+	
+	nav a {
+		text-decoration: none;
+	}
+	
+	a:hover {
+		color: #BFCC0C;
+		text-decoration: underline;
+	}
+	
+	header nav a {
+		font-size: 2em;
+		font-weight: normal;
+		/*only need line-height for if design breaks
+		line-height: 1.5em;*/
+		color: #F9FAFA;
+	}
+	
+	header nav ul li {
+		display: inline;
+		list-style-type: none;
+		padding: 0% 5%;
+		margin: 0% auto;
+	}
+	
+	.stay {
+		color: #BFCC0C;
+	}
+	
+	/*Heading Guide
+	h1: Main (Circle) Titles
+	h2: Article Titles
+	h3: Section Titles
+	h4: Tools Used Subheading
+	*/
+	
+	h1 {
+		font-size: 400%;
+		font-weight: 700; 
+		text-align: center;
+		width: 50%;
+		padding: 25% 0%;
+		margin: 2.5% 25%;
+		border-radius: 50%;
+		background-color: #BFCC0C;
+		float: left;
+		clear: left;
+	}
+	
+	h2 {
+		font-size: 300%;
+		font-weight: bold;
+		text-align: center;
+		line-height: 1.5em;
+		width: 100%;
+		border-top: 5px solid #0047A9;
+		border-bottom: 5px solid #0047A9;
+		padding: 2% 0%;
+		margin: 1% auto;
+		float: left;
+		clear: left;
+	}
+	
+	h3 {
+		font-size: 200%;
+		font-weight: 600;
+		line-height: 1.5em;
+		float: left;
+		clear: left;
+	}
+	
+	h4 {
+		font-size: 150%;
+		font-weight: 600;
+		font-style: italic;
+		width: 48%;
+		float: left;
+		clear: left;
+		margin: .5% 0% 0% 2%;
+	}
+	
+	/*Index/About Page*/
+	.introduction {
+		width: 85%;
+		margin: 0% 7.5%;
+		float: left;
+	}
+	
+	/*Sets Width, Margin-right, and floats left for blocks of text on about and work page*/
+	.textSpacing {
+		clear: left;
+		width: 100%;
+		margin: 5% 0%;
+		float: left;
+	}
+	
+	.introduction img {
+		width: 100%;
+		border-radius: 50%;
+		margin: 5% 0% 5% 0%;
+		float: left;
+	}
+	
+	.creativeBackground {
+		width: 85%;
+		margin: 0% 7.5%;
+	}
+	
+	.creativeBackground img {
+		width: 100%;
+		border-radius: 50px;
+		margin: 5% 0%;
+		float: left;
+	}
+	
+	.skills {
+		width: 100%;
+	}
+	
+	.skillsBubble {
+		width: 45%;
+		padding: 22.5% 0%;
+		border-radius: 50%;
+		background-image: radial-gradient(circle farthest-corner at 25% 20%, #27AAE1, #0047A9 50%);
+		font-size: 150%;
+		font-style: italic;
+		font-weight: 1, 500;
+		text-align: center;
+		margin: 2.5%;
+		float: left;
+	}
+	
+	#skillsBubbleRow2 {
+		width: 45%;
+		padding: 22.5% 0%;
+		border-radius: 50%;
+		background-image: radial-gradient(circle farthest-corner at 25% 20%, #27AAE1, #0047A9 50%);
+		font-size: 150%;
+		font-style: italic;
+		font-weight: 1, 500;
+		text-align: center;
+		margin: 2.5% 2.5%;
+		float: left;
+	}
+	
+	.skillsBubble2 {
+		width: 45%;
+		padding: 22.5% 0%;
+		border-radius: 50%;
+		background-image: radial-gradient(circle farthest-corner at 25% 20%, #27AAE1, #0047A9 50%);
+		font-size: 150%;
+		font-style: italic;
+		font-weight: 1, 500;
+		text-align: center;
+		margin: 2.5% 2.5%;
+		float: left;
+	}
+	
+	.favoritePastProjects {
+		width: 100%;
+		float: left;
+		clear: left;
+	}
+	
+	.gallerySlideshow img {
+		width: 90%;
+		margin: 5%;
+		float: left;
+	}
+	
+	.gallerySlideshow li {
+		list-style-type: none;
+	}
+	
+	
+	/*Work Page*/
+	.projects {
+		width: 100%;
+		float: left;
+		clear: left;
+	}
+	
+	/*Smooth Scroll Links*/
+	.projectsList {
+		text-align: center;
+		width: 100%;
+		padding: 5% 0%;
+		border-bottom: solid 5px #0047A9;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsList li {
+		display: inline;
+		list-style-type: none;
+		width: 10%;
+		border-radius: 50%;
+		padding: 2.5%;
+		margin: 2.5% 5%;
+		font-size: 2em;
+		font-weight: 700; 
+		text-align: center;
+		background-color: #BFCC0C;
+		float: center;
+	}
+	
+	.projectsList li a:hover {
+		color: purple;
+	}
+	
+	.projectsList li a {
+		color: #F9F9F9;
+		text-decoration: none;
+	}
+	
+	.toolsUsed {
+		list-style-type: circle;
+		width: 46%;
+		margin: 1% 2%;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsSchool {
+		width: 85%;
+		margin: 0% 7.5%;
+	}
+	
+	.projectsSchool img {
+		width: 50%;
+		border-radius: 50px;
+		float: right;
+		
+	}
+	
+	.projectsPersonal {
+		width: 85%;
+		margin: 0% 7.5%;
+	}
+	
+	.projectsPersonal img {
+		width: 50%;
+		border-radius: 50px;
+		float: left;
+	}
+	
+	.projectsLayout {
+		width: 100%;
+		background-color: #0047A9;
+		border-radius: 50px;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsLayout h3 {
+		width: 48%;
+		padding: 2% 0% 0% 2%;
+		float: left;
+		clear: left;
+	}
+	
+	.projectsTextLayout {
+		clear: left;
+		width: 42.5%;
+		margin-right: 5.5%;
+		padding-left: 2%;
+		float: left;
+	}
+	
+	.projectsLayout2 {
+		width: 100%;
+		float: left;
+		clear: left;
+	}
+	
+	.resume {
+		width: 60%;
+		margin: 2.5% 20%;
+		float: left;
+		clear: left;
+	}
+	
+	.resume img {
+		width: 100%;
+		border-radius: 50px;
+	}
+	
+	/*Style for both Send & Download Buttons*/
+	.sendAndDownloadButton {
+		font-size: 200%;
+		font-weight: 600;
+		width: 40%;
+		padding: 2.5%;
+		margin: 2.5% auto;
+		border-radius: 50px;
+		text-align: center;
+		color: #F9F9F9;
+		background-color: #99A30A;
+	}
+	
+	.sendAndDownloadButton:hover {
+		background-color: #BFCC0C;
+	}
+	
+	
+	/*Contact Page*/
+	.emailForm {
+		width: 60%;
+		margin: 2.5% 20%;
+		float: left;
+		clear: left;
+	}
+	
+	label {
+		display: block;
+		font-size: 150%;
+		font-weight: 400;
+		line-height: 1.5em;
+		text-align: center;
+		margin: 1% 0%;
+		width: 100%;
+		float: left;
+	}
+	
+	input {
+		display: block;
+		width: 98%;
+		padding: 1%;
+		background-color: #F9F9F9;
+	}
+	
+	textArea {
+		display: block;
+		width: 98%;
+		padding: 1%;
+		background-color: #F9F9F9;
+	}
+	
+	footer {
+		clear: left;
+		float: left;
+		width: 100%;
+		background-color: #0047A9;
+		text-align: center;
+		font-weight: 300;
+		padding: 1% 0%;
+	}
+}
+
+
+
+
+
+
+
+
+
+/* Sizes of different screens */
+
+
+/* Smartphones (portrait and landscape) ----------- max-width: 500px and less */
+
+/* iPads (portrait and landscape) ----------- 500px–900px */
+
+/* Desktops and laptops ----------- min-width: 900-980px */
+
+/* Large screens ----------- min-width: 980px and up */

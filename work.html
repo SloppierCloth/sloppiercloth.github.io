@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"> <!--declares the default language of the document as English.-->
+
+<head>
+	<meta charset="UTF-8"> <!--tells the document to write in English using the UTF-8 character set.-->
+	
+	<!--Title & Metadata-->
+	<title>Work - Hayden Jackson</title>
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1">
+	<meta name="description"
+		content="See some past work I have done and my resume. Then reach out!">
+	<meta name="keywords"
+		content="Portfolio, Design, Resume">
+	<meta http-equiv="author"
+		content="Hayden Jackson">
+	
+	<!--Font Imports-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	
+	<!--Normalize & Actual Stylesheet-->
+	<link rel="stylesheet" type="text/css" href="css/normalize.css"> <!--put first-->
+	
+	<link rel="stylesheet" type="text/css" href="css/style.css"> <!--put second so overrides the style above-->
+	
+	<!--Favicon (Lazy PNG way)-->
+	<link rel="icon" type="image/x-icon" href="images/Jackson Portfolio Favicon 2.png">
+	
+	<!-- JQUERY LIBRARY //-->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+	
+	<!-- SMOOTH SCROLL //-->
+	<script>
+
+		$(document).ready(function() {
+
+    		// Click event for any anchor tag that's href starts with #
+    		$('a[href^="#"]').click(function(event) {
+
+        	// The id of the section we want to go to.
+        	var id = $(this).attr("href");
+
+        	// An offset to push the content down from the top.
+        	var offset = 50;
+
+        	// Our scroll target : the top position of the
+        	// section that has the id referenced by our href.
+        	var target = $(id).offset().top - offset;
+
+        	// The magic...smooth scrollin' goodness.
+        	$('html, body').animate({scrollTop:target}, 500);
+
+        	//prevent the page from jumping down to our section.
+        	event.preventDefault();
+    	});
+		});
+	</script>
+</head>
+
+<!--Heading Guide
+	h1: Main (Circle) Titles
+	h2: Article Titles
+	h3: Section Titles
+	-->
+
+<body>
+	<header>
+		<nav>
+			<ul>
+				<li><a href="index.html">About</a></li>
+				<li><a href="work.html" class="stay">Work</a></li>
+				<li><a href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+	
+	<h2>Projects I have worked on</h2>
+	<article class="projects">
+		<section>
+			<ul class="projectsList">
+				<li><a href="#schoolHeader">School</a></li>
+				<li><a href="#personalHeader">Personal</a></li>
+			</ul>
+		</section>
+	</article>
+	
+	<h1 id="schoolHeader">School</h1>
+	<article class="projectsSchool">
+		<section class="projectsLayout">
+			<h3>Website Redesign</h3>
+			<p class="projectsTextLayout">This project’s goal was to redesign an existing website with a cornerstone page using HTML and CSS. I first conducted a competitive and content audit, then made a design in Figma which I referenced while coding in HTML and CSS for the first time.</p>
+			<h4>Tools Used:</h4>
+			<ul class="toolsUsed">
+				<li>Figma Design</li>
+				<li>HTML</li>
+				<li>CSS</li>
+				<li>Photoshop</li>
+			</ul>
+				<figure> <img src="images/Website Redesign CST251 Project 2 Screenshot 2025.png"
+				alt="Website Design CST251 Project 2">
+			<figcaption></figcaption>
+			</figure>
+		</section>
+		<section class="projectsLayout2">
+			<h3>Classical Mythology Chess Design</h3>
+			<p class="projectsTextLayout">My project for a class at CSUMB called Drawing for Digital Media. Our goal was to visualize a story, so I chose to design a chess set with some Greek gods and goddesses against their closest Roman equivalent.</p>
+			<h4>Tools Used:</h4>
+			<ul class="toolsUsed">
+				<li>Pen & Paper</li>
+				<li>Illustrator</li>
+				<li>Photoshop</li>
+			</ul>
+				<figure> <img src="images/202 Chess Thumbnail Jackson.jpeg"
+				alt="Greek vs. Roman Chess CST202 Final Project">
+			<figcaption></figcaption>
+			</figure>
+		</section>
+	</article>
+	
+	<h1 id="personalHeader">Personal</h1>
+	<article class="projectsPersonal">
+		<section class="projectsLayout">
+			<h3>Terraria Vanity Set Contest</h3>
+			<p class="projectsTextLayout">This is a submission I made for an art contest to add vanity sets to the game Terraria for the Journey's End update. It is not my greatest work, but it is the first art contest I took part in and I think for that I did pretty well. I did not win, but I had a lot of fun creating it and it is a good marker for me to look back and see the progress I have made since then.</p>
+			<h4>Tools Used:</h4>
+			<ul class="toolsUsed">
+				<li>Pencil & Paper</li>
+				<li>Aseprite</li>
+			</ul>
+				<figure> <img src="images/Daydreamer's Sketch.jpg"
+				alt="Terraria Daydreamer Vanity Set">
+			<figcaption></figcaption>
+			</figure>
+		</section>
+	</article>
+	
+	<h2>Resume</h2>
+	<article class="resume">
+		<figure> <img src="images/markus-winkler-XKKuY4ottJ0-unsplash.jpg"
+			alt="Resume">
+			<figcaption></figcaption>
+		</figure>
+		<p class="sendAndDownloadButton">Download</p>
+	</article>
+	
+	<footer>
+		<figure> <img src=""
+			alt = "LinkedIn">
+			<figcaption>LinkedIn</figcaption>
+		</figure>
+		<figure> <img src=""
+			alt = "GitHub">
+			<figcaption>GitHub</figcaption>
+		</figure>
+		<figure> <img src=""
+			alt = "Itch.io">
+			<figcaption>Itch.io</figcaption>
+		</figure>
+		<section class="copyrightText">
+			<p>&copy; Copyright by Hayden Jackson. All Rights Reserved.</p>
+		</section>
+	</footer>
+
+</body>
+
+</html>
