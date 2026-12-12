@@ -36,8 +36,9 @@ and (min-width: 600px) {
 		width: 100%;
 		padding: 1.5% 0% 1.25% 0%;
 		margin: 1.5% auto;
-		float: center;
-		clear: center;
+		/*float: center;
+		clear: center;*/
+		position: sticky;
 	}
 	
 	nav a {
@@ -384,11 +385,17 @@ and (min-width: 600px) {
 		background-color: #F9F9F9;
 	}
 	
+	/*Case Study Stuff*/
+	.caseStudyLayout {
+		width: 90%;
+		margin: 10% 5% 0%;
+		float: left;
+	}
+	
 	.starImage {
 		width: 50%;
 		margin: auto;
 		float: left;
-		clear: left;
 	}
 	
 	footer {
@@ -803,6 +810,16 @@ and (max-width: 600px) {
 		text-align: center;
 		font-weight: 300;
 		padding: 1% 0%;
+	}
+	
+	footer img figcaption {
+		text-decoration: none;
+		color: #F9FAFA;
+	}
+	
+	footer a:hover {
+		color: #BFCC0C;
+		text-decoration: underline;
 	}
 }
 
